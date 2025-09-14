@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # provisioner keys create
 
 Create a new provisioner key

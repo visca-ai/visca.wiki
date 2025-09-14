@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # server postgres-builtin-serve
 
 Run the built-in PostgreSQL deployment.

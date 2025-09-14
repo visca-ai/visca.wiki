@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # tokens create
 
 Create a token

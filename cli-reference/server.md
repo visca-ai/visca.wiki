@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # server
 
 Start a visca server

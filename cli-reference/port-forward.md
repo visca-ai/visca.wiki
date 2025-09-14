@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # port-forward
 
 Forward ports from a workspace to the local machine. For reverse port forwarding, use "visca ssh -R".

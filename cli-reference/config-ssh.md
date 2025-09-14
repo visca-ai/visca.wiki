@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # config-ssh
 
 Add an SSH Host entry for your workspaces "ssh visca.workspace"

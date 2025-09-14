@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # publickey
 
 Output your visca public key used for Git operations

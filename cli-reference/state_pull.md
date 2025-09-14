@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # state pull
 
 Pull a Terraform state file from a workspace.

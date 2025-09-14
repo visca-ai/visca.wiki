@@ -1,5 +1,3 @@
-{/* DO NOT EDIT | GENERATED CONTENT */}
-
 # organizations roles edit
 
 Edit an organization custom role
